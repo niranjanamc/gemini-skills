@@ -1,0 +1,3 @@
+# Pure standard library - no external dependencies required for template-server.
+# If using the official MCP Python SDK for advanced servers, add:
+# mcp>=1.0.0

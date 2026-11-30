@@ -1,0 +1,11 @@
+{
+  "name": "gemini-skills",
+  "displayName": "Gemini Custom Skills & MCP Tools",
+  "version": "1.0.0",
+  "description": "Custom skills and MCP servers repository for Antigravity IDE and CLI",
+  "author": {
+    "name": "Niranjana Murthy C",
+    "email": "niranjana.mc@gmail.com"
+  },
+  "repository": "https://github.com/niranjanamc/gemini-skills.git"
+}
