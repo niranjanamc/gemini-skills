@@ -36,6 +36,8 @@ gemini-skills/
 │   ├── plugin.json                     # Antigravity Plugin manifest
 │   └── mcp_config.json                 # Declarative MCP server definitions
 ├── skills/                             # Custom skills catalog
+│   ├── prompt-architect/               # Level 1 prompt engineering skill
+│   │   └── SKILL.md                    # 7-phase workflow & 12-point audit
 │   └── security-scan/                  # Level 2 modular security scan skill
 │       ├── SKILL.md                    # Core router & rules
 │       └── references/                 # Domain-specific rulebooks
@@ -61,6 +63,7 @@ gemini-skills/
 
 | Skill | Type | Description |
 | :--- | :--- | :--- |
+| **`prompt-architect`** | Level 1 (Single-file) | Transforms raw requests into model-agnostic, production-grade `.prompt.md` files via a 7-phase workflow and 12-point verification audit. |
 | **`security-scan`** | Level 2 (Modular) | White-box adversarial security & PII compliance review of web apps, APIs, Supabase, and cloud configs (OWASP Top 10, Supabase RLS, DDoS resilience, DPDP Act / GDPR). |
 
 ### 2. MCP Servers
